@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <script src="vtk.js"></script>
+  <script src="d3.js"></script>
+  <script src="flowvis.js"></script>
+</head>
+
+<body>
+  <div id="topbar">
+    <input type="file" id="loadData">
+  </div>
+  <div id="vfplot"></div>
+  <div>
+    <h1>Written Questions</h1>
+    <ol>
+      <li>
+        I'm using a few different channels simultaneously. The starting coordinate of a vector is marked with a black
+        circle. This imples the direction of a glyph goes from the end with the circle to the end without. The velocity
+        is shown through both the length and color of the glyph. Note that the length does not correspond exactly with
+        the magnitude of the vector.
+      </li>
+      <li>There will be two contours, such that they might either cut across, or run roughy parallel to each other.</li>
+      <li>
+        Textures can be great at showing complex flow patterns, due to the density of patterns. However, by smearing
+        textures to visualize flow, the length of the path can no longer be used as a channel to encode velocity.
+      </li>
+    </ol>
+  </div>
+  <script type="text/javascript" src="a06.js"></script>
+</body>
+
+</html>
